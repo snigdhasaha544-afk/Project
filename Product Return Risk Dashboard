@@ -1,0 +1,43 @@
+Problem
+High product return rates impact revenue, logistics cost, and customer satisfaction. Businesses need visibility into return patterns.
+ Objective
+Build an interactive dashboard to:
+- Identify high-return products
+- Track return trends over time
+- Compare return rate vs sales performance
+- Detect regional return patterns
+
+Tools Used
+- Power BI
+- SQL
+- Excel / CSV
+- Python (optional)
+
+ Key Metrics
+- Total Orders: 1552
+- Total Sales: ₹7,15,806
+- Total Returns: 362
+- Return Rate: 23%
+
+ Key Insights
+- Office Supplies contribute highest returns (~58%)
+- Return rate is declining monthly → operational improvement
+- Certain products show 100% return rate → data or quality issue
+- Technology category has lowest return rate → stable segment
+
+Dashboard Features
+- Dynamic filters (Region, Month, Category)
+- Map-based regional analysis
+- Return rate vs target gauge
+- Product-level deep dive
+
+Business Impact
+- Helps reduce return losses
+- Identifies defective/high-risk products
+- Improves inventory and quality decisions
+ How to Use
+1. Download .pbix file
+2. Open in Power BI Desktop
+3. Interact with filters
+
+Author: Snigdha Saha
